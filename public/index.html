@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nahomi's 15th Birthday Celebration</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="contenedor-principal">
+
+    <div class="invitacion">
+      <div class="contenido">
+        <div class="saludo-familia" id="saludo-familia" style="display:none;"></div>
+        <a href="#textura" class="boton-ingresar">Ingresar</a>
+      </div>
+    </div>
+
+    <div class="seccion-textura" id="textura">
+      <img src="23.png" alt="Textura decorativa" class="img-textura">
+    </div>
+    <div class="seccion-textura" id="textura">
+      <img src="24.png" alt="Textura decorativa" class="img-textura">
+    </div>
+
+    <div class="seccion-car-verde" id="retratos">
+      <div class="contenido-ubicacion animado-scroll">
+        <img src="cor.jpeg" alt="Cocodrilo" class="icono-cocodrilo">
+        <h2>Mis retratos</h2>
+        <p class="mensaje-retratos">
+          “Entre luz, sonrisas y sueños se inmortaliza mi sesión de XV años.
+          Un recuerdo único de una etapa que marca el inicio de nuevas ilusiones.”
+        </p>
+        <div class="carrusel">
+          <img id="imagen-carrusel" src="n1.jpeg" alt="Retrato 1">
+        </div>
+      </div>
+    </div>
+
+    <div class="seccion-coc-verde" id="cuenta-regresiva">
+      <div class="contenido-ubicacion animado-scroll">
+        <img src="cab.jpeg" alt="Princesa" class="icono-cocodrilo">
+        <h2>Cuenta regresiva...</h2>
+        <p class="mensaje-cuenta">
+          La cuenta regresiva para un día mágico ha comenzado.
+          Cada latido, cada sonrisa y cada recuerdo nos acercan al momento de celebrar los XV años de Nahomi.<br><br>
+        
+          <span style="display:block; font-size:0.85rem; color:#6b6b6b;">
+            <strong>Misa de acción de gracias</strong><br>
+            Iglesia de la Virgen de las Lágrimas<br>
+            Tetepango, Hgo.
+            <br>
+            <strong>17 de Enero de 2026</strong><br>
+          <strong>14:00 hrs</strong><br><br>
+          </span>
+        </p>
+
+        <div class="reloj">
+          <div><span id="dias2">0</span><small>días</small></div>
+          <div><span id="horas2">0</span><small>horas</small></div>
+          <div><span id="minutos2">0</span><small>min</small></div>
+          <div><span id="segundos2">0</span><small>seg</small></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="seccion-rec-verde" id="ubicacion">
+      <div class="contenido-ubicacion animado-scroll">
+        <img src="cac.jpeg" alt="Ubicación" class="icono-cocodrilo">
+        <h2>Recepción</h2>
+        <p><strong>Fecha:</strong> 17 de Enero del 2026</p>
+        <p><strong>Hora:</strong> 16:00 hrs</p>
+        <p><strong>Dirección:</strong><br>
+          <em>Av. cuauhtémoc s/n Barrio Espiritú Santo</em>
+        </p>
+
+        <div class="mapa-contenedor">
+          <iframe
+            src="https://www.google.com/maps?q=20.1086784,-99.1528810&hl=es&z=17&output=embed"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <a href="https://maps.app.goo.gl/UNACwhR9zZZk32bp8"
+   target="_blank" class="boton-mapa">
+  Cómo llegar
+</a>
+      </div>
+    </div>
+
+    <div class="seccion-car-verde" id="confirmacion">
+      <div class="contenido-ubicacion animado-scroll">
+        <img src="som.jpeg" alt="Confirmación" class="icono-cocodrilo">
+        <h2>Pases asignados</h2>
+
+        <section class="rsvp">
+          <div id="panel-pases"></div>
+        
+          <form method="POST" action="/logout" style="margin-top:12px;">
+             <button type="submit" class="boton-mapa" style="border:none; cursor:pointer;">Salir</button> 
+          </form>
+        </section>
+      </div>
+    </div>
+
+    <footer class="footer-invitacion" id="footer">
+      <div class="contenido-footer">
+    
+        <p>
+          Gracias por ser parte de este momento tan especial en mi vida.<br>
+          <strong>Con cariño, Nahomi.</strong>
+        </p>
+        <strong>Desarrollado por:</strong>
+        <!-- Tarjeta centrada -->
+        <div class="footer-card">
+          <img src="Fran.png" alt="Tarjeta de presentación">
+        </div>
+    
+      </div>
+    </footer>
+  </div>
+
+  <audio id="musica1" autoplay loop>
+    <source src="lana.mp3" type="audio/mpeg">
+    Tu navegador no soporta reproducción de audio.
+  </audio>
+
+  <script type="module" src="form.js"></script>
+</body>
+</html>

@@ -1,0 +1,672 @@
+/* =========================================================
+🎨 VARIABLES Y CONFIGURACIÓN GLOBAL
+========================================================= */
+:root {
+  --rb-navy: #001638;
+  --rb-navy-2: #0a193d;
+  --rb-red: #DB002C;
+  --rb-yellow: #FFC400;
+  --rb-text: #f5f7ff;
+
+  /* ✅ FIX: background variable used in body */
+  --rb-bg: #0b0f20;
+
+  /* 🎨 Nueva tipografía global */
+  --font-title: 'Century Gothic', 'Avant Garde', Arial, sans-serif;
+  --font-body: 'Century Gothic', 'Avant Garde', Arial, sans-serif;
+
+  --rb-panel: #0d1226;
+  --rb-panel-2: #141a33;
+  --rb-tile: #0b0f20;
+  --rb-tile-edge: rgba(255,255,255,.06);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  background: var(--rb-bg);
+}
+
+/* Aplica Century Gothic a todo el sitio */
+* {
+  font-family: 'Century Gothic', 'Avant Garde', Arial, sans-serif;
+}
+.contenedor-principal {
+  max-width: 741px;
+  margin: 0 auto;
+  width: 100%;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* =========================================================
+🏁 SECCIÓN 1: PORTADA / PANTALLA DE BIENVENIDA
+========================================================= */
+.invitacion {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-image: url('Nahomi.png');
+  background-size: contain;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-color: #161812;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.contenido {
+  width: 80%;
+  max-width: 600px;
+  text-align: center;
+  color: #4b2e12;
+  background-color: rgba(255, 255, 255, 0);
+}
+
+/* =========================================================
+💖 BOTÓN DE ENTRADA – ESTILO ELEGANTE FUCSIA
+========================================================= */
+.boton-ingresar {
+  display: inline-block;
+  margin-top: 36rem;
+  padding: 1rem 3rem;
+  border-radius: 999px;
+
+  
+
+  /* 🎨 Colores principales */
+  background: linear-gradient(135deg, #c2185b, #e91e63); /* fucsia elegante */
+  color: #fff; /* letras blancas */
+  text-decoration: none;
+
+  /* ✨ Tipografía */
+  font-family: 'Century Gothic', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  /* 💫 Sombras y profundidad */
+  box-shadow:
+    0 8px 18px rgba(233, 30, 99, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+/* Hover (efecto al pasar el mouse) */
+.boton-ingresar:hover {
+  background: linear-gradient(135deg, #e91e63, #ad1457);
+  box-shadow:
+    0 10px 24px rgba(233, 30, 99, 0.6),
+    0 0 10px rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Active (clic) */
+.boton-ingresar:active {
+  transform: translateY(0);
+  box-shadow:
+    0 6px 14px rgba(233, 30, 99, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+/* Focus accesible */
+.boton-ingresar:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 3px rgba(255, 255, 255, 0.85),
+    0 0 0 6px rgba(233, 30, 99, 0.6);
+}
+
+/* =========================================================
+🎨 SECCIÓN 2: TEXTURA DECORATIVA
+========================================================= */
+.seccion-textura {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #161812;
+}
+.img-textura {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+/* =========================================================
+📸 SECCIÓN 3: RETRATOS / GALERÍA
+========================================================= */
+.seccion-car-verde {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-image: url('Nahomi-2.png');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-color: #091127;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icono-cocodrilo {
+  width: 60px;
+  display: block;
+  margin: 0 auto 1rem auto;
+}
+
+.contenido-ubicacion {
+  background-color: #ffffff;
+  padding: 1.2rem 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  width: 90%;
+  max-width: 300px;
+  margin: 2rem auto 0 auto;
+  position: relative;
+  top: 45px;
+}
+
+.mensaje-retratos {
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.carrusel {
+  width: 80%;
+  max-width: 380px;
+  margin: 1rem auto;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+  transition: all 0.3s ease;
+}
+
+.carrusel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 14px;
+  transition: opacity 0.5s ease, transform 0.3s ease;
+}
+
+.carrusel img.fade-in { opacity: 1; transform: scale(1); }
+.carrusel img.fade-out { opacity: 0; transform: scale(0.98); }
+
+@media (max-width: 480px) {
+  .carrusel { width: 95%; max-width: 320px; }
+}
+
+/* =========================================================
+🕒 SECCIÓN 4: CUENTA REGRESIVA
+========================================================= */
+.seccion-coc-verde {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-image: url('Nahomi-2.png');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-color: #091127;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mensaje-cuenta {
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+/* =========================================================
+📍 SECCIÓN 5: UBICACIÓN DEL EVENTO
+========================================================= */
+.seccion-rec-verde {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-image: url('Nahomi-2.png');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-color: #091127;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mapa-contenedor {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  margin: 1rem 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.mapa-contenedor iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.boton-mapa {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #ead9c7;
+  color: #5a3e1b;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+.boton-mapa:hover { background-color: #dfc4ad; }
+
+/* =========================================================
+💌 SECCIÓN 6: CONFIRMACIÓN DE ASISTENCIA
+========================================================= */
+#form-confirmacion {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+#form-confirmacion textarea,
+#form-confirmacion select {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+#form-confirmacion button {
+  padding: 0.7rem;
+  background-color: #ead9c7;
+  color: #5a3e1b;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+#form-confirmacion button:hover { background-color: #dfc4ad; }
+
+.mensaje-confirmacion {
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 1.2rem;
+  line-height: 1.5;
+}
+
+/* =========================================================
+❤️ SECCIÓN 7: PIE DE PÁGINA
+========================================================= */
+.footer-invitacion {
+  background-color: #ffffff;
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #110b05;
+  border-top: 2px solid #f5f4f3;
+}
+
+.contenido-footer { width: 90%; max-width: 300px; margin: 0 auto; }
+
+.contenido-footer p,
+.contenido-footer strong {
+  font-weight: 700;
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* =========================================================
+🎬 ANIMACIONES Y EFECTOS
+========================================================= */
+.animado-scroll { opacity: 0; transform: translateX(-100px); transition: all 0.8s ease; }
+.animado-scroll.mostrar { opacity: 1; transform: translateX(0); }
+
+/* =========================================================
+📱 RESPONSIVE
+========================================================= */
+@media screen and (max-width: 480px) {
+  .contenido-ubicacion,
+  .contenido-footer { padding: 1rem; font-size: 0.85rem; max-width: 95%; }
+  .mensaje-cuenta,
+  .mensaje-confirmacion { font-size: 0.8rem; }
+}
+
+/* =========================================================
+✨ DESTACAR ÍCONOS PRINCIPALES
+========================================================= */
+#cuenta-regresiva .icono-cocodrilo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 1.5rem;
+  filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.3));
+  transition: transform 0.3s ease;
+}
+#cuenta-regresiva .icono-cocodrilo:hover { transform: scale(1.1); }
+
+#ubicacion .icono-cocodrilo {
+  width: 140px;
+  height: auto;
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s ease;
+}
+#ubicacion .icono-cocodrilo:hover { transform: scale(1.1); }
+
+#confirmacion .icono-cocodrilo {
+  width: 115px;
+  height: auto;
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s ease;
+}
+#confirmacion .icono-cocodrilo:hover { transform: scale(1.1); }
+
+/* =========================================================
+🌸 RELOJ – ESTILO ELEGANTE SUAVE
+========================================================= */
+.reloj {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(80px, 1fr));
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.reloj div {
+  background: linear-gradient(145deg, #f9f4f5, #f3e7ea);
+  border: 1px solid rgba(235, 195, 208, 0.4);
+  border-radius: 18px;
+  padding: 1rem 0.8rem;
+  text-align: center;
+  box-shadow:
+    0 6px 16px rgba(0, 0, 0, 0.15),
+    inset 0 1px 3px rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(4px);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.reloj div:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 10px 22px rgba(0, 0, 0, 0.25),
+    0 0 10px rgba(240, 200, 210, 0.4);
+}
+
+.reloj span {
+  display: block;
+  font-weight: 700;
+  font-size: 2.3rem;
+  color: #9c6b78;
+  text-shadow:
+    0 0 8px rgba(255, 240, 245, 0.6),
+    0 0 16px rgba(255, 182, 193, 0.2);
+}
+
+.reloj small {
+  display: block;
+  margin-top: .3rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #7a5b64;
+  opacity: 0.85;
+}
+
+@media (max-width: 480px) {
+  .reloj { grid-template-columns: repeat(2, minmax(100px, 1fr)); gap: 0.8rem; }
+  .reloj span { font-size: 2rem; }
+}
+
+/* =========================================================
+🪪 TARJETA DE PRESENTACIÓN CENTRADA EN FOOTER
+========================================================= */
+
+.footer-card {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.footer-card img {
+  width: 280px;          /* ajusta si la quieres más grande/pequeña */
+  max-width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease;
+}
+
+.footer-card img:hover {
+  transform: scale(1.04);
+}
+
+/* 📱 En móvil un poco más grande */
+@media (max-width: 480px) {
+  .footer-card img {
+    width: 320px;
+  }
+}
+
+/* =========================================================
+🎟️ APARTADO DE PASES – IMAGEN DINÁMICA
+========================================================= */
+
+.pase-imagen-contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.pase-imagen-contenedor img {
+  width: 100%;
+  max-width: 320px;        /* tamaño elegante */
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+}
+
+/* Texto de respaldo (por si no existe la imagen) */
+.pase-fallback {
+  background: #fff;
+  padding: 14px 16px;
+  border-radius: 14px;
+  font-size: 1rem;
+  color: #444;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* 📱 Móvil */
+@media (max-width: 480px) {
+  .pase-imagen-contenedor img {
+    max-width: 360px;
+  }
+}
+
+
+
+/* =========================================================
+🎟️ PASE – ANIMACIÓN + EFECTO TICKET + MENSAJE AL TOCAR
+========================================================= */
+
+.ticket-wrap {
+  margin-top: 1rem;
+  display: grid;
+  justify-items: center;
+  gap: .65rem;
+
+  /* aparición */
+  opacity: 0;
+  transform: translateY(16px) scale(.98);
+  transition: opacity .55s ease, transform .55s ease;
+}
+
+.ticket-wrap.is-in {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Botón contenedor para permitir tap/click */
+.ticket-btn {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Imagen del ticket */
+.ticket-img {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 18px;
+
+  box-shadow:
+    0 14px 34px rgba(0,0,0,0.28),
+    0 1px 0 rgba(255,255,255,0.25) inset;
+
+  transform: perspective(900px) rotateX(0deg) rotateY(0deg);
+  transition: transform .35s ease, box-shadow .35s ease, filter .35s ease;
+}
+
+/* Efecto “ticket” al pasar el mouse (desktop) */
+@media (hover: hover) and (pointer: fine) {
+  .ticket-btn:hover .ticket-img {
+    transform: perspective(900px) rotateX(3deg) rotateY(-4deg) translateY(-2px);
+    box-shadow:
+      0 20px 46px rgba(0,0,0,0.34),
+      0 1px 0 rgba(255,255,255,0.28) inset;
+    filter: saturate(1.05);
+  }
+}
+
+/* Efecto al tocar/click (móvil y desktop) */
+.ticket-btn:active .ticket-img {
+  transform: perspective(900px) rotateX(2deg) rotateY(-2deg) scale(0.995);
+}
+
+/* Pequeño “bounce” al tocar */
+.ticket-wrap.is-bounce .ticket-img {
+  animation: ticket-bounce .35s ease;
+}
+@keyframes ticket-bounce {
+  0%   { transform: perspective(900px) scale(1); }
+  50%  { transform: perspective(900px) scale(1.015); }
+  100% { transform: perspective(900px) scale(1); }
+}
+
+.ticket-hint {
+  font-size: .85rem;
+  color: #666;
+}
+
+/* Toast (mensaje flotante) */
+.ticket-toast {
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+
+  background: rgba(0,0,0,0.75);
+  color: #fff;
+  padding: .65rem .9rem;
+  border-radius: 999px;
+  font-size: .9rem;
+  letter-spacing: .02em;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+  transition: opacity .25s ease, transform .25s ease;
+}
+
+.ticket-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Fallback si no existe imagen */
+.ticket-fallback {
+  background: #fff;
+  padding: 14px 16px;
+  border-radius: 14px;
+  font-size: 1rem;
+  color: #444;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .ticket-img { max-width: 380px; }
+}
+
+/* 👋 Saludo arriba en portada */
+.invitacion .contenido{
+  position: relative;
+  height: 100%;
+}
+
+.saludo-familia{
+  position: absolute;
+  top: 1rem;            /* 🔼 MUCHO más arriba */
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  width: min(680px, 92%);
+  padding: .85rem 1.1rem;
+  border-radius: 18px;
+
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(6px);
+
+  color: #fff;
+  text-align: center;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: .02em;
+
+  box-shadow: 0 10px 28px rgba(0,0,0,.38);
+  z-index: 2;
+}
+
+@media (max-width: 480px){
+  .saludo-familia{
+    top: 1rem;            /* 🔼 arriba también en celular */
+    font-size: 1rem;
+  }
+}
+
+
+.ticket-text{
+  max-width: 360px;
+  text-align: center;
+  font-size: .9rem;
+  line-height: 1.45;
+  color: #555;
+  background: #fff;
+  border-radius: 14px;
+  padding: 12px 14px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.16);
+}
+
+@media (max-width: 480px) {
+  .boton-ingresar {
+    margin-top: 26rem;    /* balanceado para celular */
+  }
+}
